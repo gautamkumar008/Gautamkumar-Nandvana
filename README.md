@@ -70,8 +70,6 @@ I focus on:
 > My goal is to build useful systems and help others learn through projects and knowledge sharing.
 
 ---
-
----
 ## 🧠 Backend Expertise & Philosophy
 
 I specialize in building **robust, scalable, and secure backend systems**. My focus is on writing **clean code**, designing **efficient APIs**, and creating **scalable architectures**.
